@@ -49,7 +49,7 @@
 
 - [Dexanode Codespaces Guide](https://github.com/Dexanode/technocore-did) - Step-by-step browser and mobile tutorial for running Technocore DID via GitHub Codespaces.
 - [Tat Thang Creator Guide](https://x.com/tatthang) - Educational breakdown of Technocore signed messaging and community contribution verification.
-
+- [Windows + PowerShell Complete Onboarding Guide](https://x.com/fuluyan8866/status/2092156558843302036) - Full beginner-friendly guide for Windows users (uv install, DID generation, signing, identity note, common pitfalls)
 ---
 
 ## Infrastructure & Verification
